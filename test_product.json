@@ -1,0 +1,9 @@
+{
+  "name": "iPhone 15",
+  "description": "Latest Apple smartphone",
+  "price": 999.99,
+  "quantity": 50,
+  "category": "Electronics",
+  "sku": "IPHONE-001",
+  "createdBy": "admin"
+}

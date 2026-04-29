@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: Product Inventory Management System
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/product_inventory
+      database: product_inventory
+  security:
+    user:
+      name: admin
+      password: admin123
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    org.springframework.security: DEBUG
